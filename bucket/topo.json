@@ -1,12 +1,12 @@
 {
-  "version": "0.1.0-alpha.13",
+  "version": "0.1.0-alpha.14",
   "description": "Describe your software in plain text; get diagrams and documents",
   "homepage": "https://gautampachnanda101.github.io/topologue/",
   "license": "BUSL-1.1",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.13/topo_Windows_x86_64.zip",
-      "hash": "f3e82cbc7c8a01d7272957afbaf34ea6bc5d4533f5f894c28ae69d468954a441"
+      "url": "https://github.com/gautampachnanda101/topologue/releases/download/v0.1.0-alpha.14/topo_Windows_x86_64.zip",
+      "hash": "9223f2abd1257b861ba5520786650569baa58c5bfabc01695ca11484b78ee4fe"
     }
   },
   "bin": "topo.exe",
